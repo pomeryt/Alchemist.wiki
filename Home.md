@@ -6,7 +6,7 @@ Welcome to the Alchemy wiki!
 <ul>
  <li>[[중단원1]]
   <ul>
-   <li>[[소단원1-1]]</li>
+   <li>[[룬]]</li>
    <li>[[소단원1-2]]</li>
    <li>[[소단원1-3]]</li>
    <li>[[소단원1-4]]</li>
