@@ -16,5 +16,5 @@ Example of bad commit message:
 > Added username to registration form.
 
 Reason:
-- The verb is not plain form. Don't write something like "Adds" or "Added".
+- The verb is not in plain form. Don't write something like "Adds" or "Added".
 - No ticket number.
